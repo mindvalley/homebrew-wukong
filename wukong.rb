@@ -4,23 +4,23 @@
 class Wukong < Formula
   desc "A Swiss-army Knife CLI For Mindvalley Developers"
   homepage "https://github.com/mindvalley/wukong-cli"
-  version "2.1.6"
+  version "2.2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/mindvalley/wukong-cli/releases/download/#{version}/wukong-v#{version}-macOS-arm.tar.gz"
-      sha256 "bb9671d7447a326a7b297e7dd0735ad81b1f85dbb664c6f7a94addf72f114f85"
+      sha256 "121fa58d890e8701f42d71c521be2f7d01a4fe3e6a5cdee107b06da71b2eb78d"
     end
 
     on_intel do
       url "https://github.com/mindvalley/wukong-cli/releases/download/#{version}/wukong-v#{version}-macOS-x86.tar.gz"
-      sha256 "ce39cbe16c9eded16310e13a35dc774c2f21241e6968b3ee39ee670be56d81cd"
+      sha256 "1b73433bdfe2c071e5c3a80d902f0d81b6241cda8bb590649b705840588b36c3"
     end
   end
 
   on_linux do
     url "https://github.com/mindvalley/wukong-cli/releases/download/#{version}/wukong-v#{version}-linux-x86.tar.gz"
-    sha256 "b381ef77bc9f0a2809953845f1ce00b432f30b29ef4560c33a874929999a4f8d"
+    sha256 "3124a5a89925000a3c538cfca5435ef8a137c3b5d206e1edcb06a390ef3e280e"
   end
 
 
